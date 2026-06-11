@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marco Luongo - La Casa della Musica 1926</title>
+
+<style>
+body{
+    margin:0;
+    background:#f8f9fa;
+    font-family:Linux Libertine, Georgia, Times, serif;
+    color:#202122;
+}
+
+#topbar{
+    background:#ffffff;
+    border-bottom:1px solid #a2a9b1;
+    padding:10px 20px;
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    margin-right:15px;
+}
+
+.logo-text{
+    font-family:serif;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    background:white;
+}
+
+.sidebar{
+    width:180px;
+    background:#f8f9fa;
+    border-right:1px solid #a2a9b1;
+    padding:20px;
+}
+
+.sidebar h3{
+    font-size:14px;
+    margin-top:20px;
+    border-bottom:1px solid #a2a9b1;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    margin:8px 0;
+    font-size:14px;
+}
+
+.content{
+    flex:1;
+    padding:30px;
+}
+
+h1{
+    font-weight:normal;
+    border-bottom:1px solid #a2a9b1;
+    padding-bottom:8px;
+}
+
+h2{
+    border-bottom:1px solid #a2a9b1;
+    font-weight:normal;
+    margin-top:30px;
+}
+
+.infobox{
+    float:right;
+    width:300px;
+    margin:0 0 20px 20px;
+    border:1px solid #a2a9b1;
+    background:#f8f9fa;
+    font-size:14px;
+}
+
+.infobox-title{
+    background:#cedff2;
+    text-align:center;
+    padding:10px;
+    font-weight:bold;
+}
+
+.infobox table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.infobox th{
+    text-align:left;
+    padding:8px;
+    width:40%;
+    border-top:1px solid #eaecf0;
+}
+
+.infobox td{
+    padding:8px;
+    border-top:1px solid #eaecf0;
+}
+
+.toc{
+    width:300px;
+    border:1px solid #a2a9b1;
+    background:#f8f9fa;
+    padding:10px;
+    margin:20px 0;
+}
+
+.toc h3{
+    text-align:center;
+    margin-top:0;
+}
+
+.footer{
+    margin-top:40px;
+    padding-top:20px;
+    border-top:1px solid #a2a9b1;
+    font-size:12px;
+    color:#54595d;
+}
+
+a{
+    color:#0645ad;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+</style>
+</head>
+
+<body>
+
+<div id="topbar">
+    <div class="logo">🌐</div>
+    <div class="logo-text">
+        <strong>Wikipedia</strong><br>
+        <small>L'enciclopedia libera</small>
+    </div>
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+    <h3>Navigazione</h3>
+    <ul>
+        <li>Pagina principale</li>
+        <li>Ultime modifiche</li>
+        <li>Una voce a caso</li>
+        <li>Aiuto</li>
+    </ul>
+
+    <h3>Strumenti</h3>
+    <ul>
+        <li>Puntano qui</li>
+        <li>Modifiche correlate</li>
+        <li>Versione stampabile</li>
+    </ul>
+</div>
+
+<div class="content">
+
+<h1>Marco Luongo</h1>
+
+<div class="infobox">
+    <div class="infobox-title">
+        Marco Luongo
+        <br>
+        "La Casa della Musica 1926"
+    </div>
+
+    <table>
+        <tr>
+            <th>Nome</th>
+            <td>Marco Luongo</td>
+        </tr>
+        <tr>
+            <th>Conosciuto come</th>
+            <td>La Casa della Musica 1926</td>
+        </tr>
+        <tr>
+            <th>Nascita</th>
+            <td>23 febbraio 1998<br>Vidin, Bulgaria</td>
+        </tr>
+        <tr>
+            <th>Professione</th>
+            <td>Produttore musicale, cantante, tecnico del suono</td>
+        </tr>
+        <tr>
+            <th>Attività</th>
+            <td>2018 – presente</td>
+        </tr>
+        <tr>
+            <th>Genere</th>
+            <td>Reggaeton, Pop, Musica elettronica</td>
+        </tr>
+        <tr>
+            <th>Formazione</th>
+            <td>Conservatorio San Pietro a Majella</td>
+        </tr>
+    </table>
+</div>
+
+<p>
+<b>Marco Luongo</b> (Vidin, 23 febbraio 1998), conosciuto come
+<b>"La Casa della Musica 1926"</b>, è un produttore musicale,
+cantante e tecnico del suono italiano.
+</p>
+
+<div class="toc">
+    <h3>Indice</h3>
+    <ol>
+        <li>Biografia</li>
+        <li>Formazione</li>
+        <li>Carriera</li>
+        <li>Curiosità</li>
+    </ol>
+</div>
+
+<h2>Biografia</h2>
+
+<p>
+Marco Luongo nasce a Vidin, in Bulgaria, il 23 febbraio 1998.
+Fin da giovane sviluppa un forte interesse per la musica e
+per le tecnologie audio.
+</p>
+
+<h2>Formazione</h2>
+
+<p>
+Ha conseguito il diploma di Tecnico del Suono rilasciato dalla
+Regione Campania ed è utente certificato Ableton Live.
+</p>
+
+<p>
+Prosegue gli studi presso il Conservatorio di San Pietro a Majella
+di Napoli frequentando il corso magistrale di Musica Elettronica.
+</p>
+
+<h2>Carriera</h2>
+
+<p>
+La sua attività artistica inizia nel 2018 con la pubblicazione
+e la produzione di brani estivi influenzati dal reggaeton.
+</p>
+
+<p>
+Ha partecipato al Tour Music Fest ideato da Mogol,
+esperienza che ha contribuito alla sua crescita professionale.
+</p>
+
+<h2>Curiosità</h2>
+
+<ul>
+<li>Grande fan dell'artista Liberato.</li>
+<li>Produttore e cantante indipendente.</li>
+<li>Appassionato di sound design e produzione elettronica.</li>
+</ul>
+
+<div class="footer">
+Questa pagina è stata modificata l'11 giugno 2026 alle 20:00.
+<br><br>
+Il testo è disponibile secondo la licenza Creative Commons.
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
